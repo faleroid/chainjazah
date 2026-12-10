@@ -15,7 +15,6 @@ from app.security.encryption import (
     decrypt_data
 )
 
-
 def test_rsa_signature(tmp_path):
     private_path = tmp_path / "private.pem"
     public_path = tmp_path / "public.pem"

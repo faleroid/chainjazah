@@ -6,3 +6,12 @@ __pycache__/
 
 storage/keys/*
 storage/certificates/*
+
+database/*.db
+database/chain.json
+
+storage/keys/*
+storage/certificates/*
+
+!.gitkeep
+.env
