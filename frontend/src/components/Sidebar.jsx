@@ -16,7 +16,7 @@ const menus = [
 
 export default function Sidebar() {
   return (
-    <aside className="flex h-screen w-64 flex-col border-r border-slate-200 bg-white">
+    <aside className="sticky top-0 flex h-screen w-64 shrink-0 flex-col self-start border-r border-slate-200 bg-white">
       <div className="flex h-20 items-center gap-3 border-b border-slate-200 px-6">
         <div className="rounded-xl bg-blue-600 p-2 text-white">
           <GraduationCap size={24} />

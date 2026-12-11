@@ -40,6 +40,26 @@ def allowed_pdf(filename):
     )
 
 
+@certificate_bp.route("", methods=["GET"])
+@admin_required
+def list_certificates():
+    blockchain = current_app.extensions["blockchain"]
+    certificates = []
+    for block in blockchain.chain:
+        data = block.data
+        if block.index == 0 or "nomor_ijazah" not in data:
+            continue
+        certificates.append({
+            "nomor_ijazah": data["nomor_ijazah"],
+            "prodi": data.get("prodi"),
+            "tanggal_lulus": data.get("tanggal_lulus"),
+            "block_index": block.index,
+            "block_hash": block.hash,
+            "timestamp": block.timestamp,
+        })
+    return jsonify({"success": True, "certificates": certificates})
+
+
 @certificate_bp.route("", methods=["POST"])
 @admin_required
 def issue_certificate():

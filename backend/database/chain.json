@@ -1,0 +1,29 @@
+[
+    {
+        "index": 0,
+        "timestamp": "2026-12-11T09:30:03.069364+00:00",
+        "data": {
+            "message": "Genesis Block ChainIjazah"
+        },
+        "previous_hash": "0",
+        "nonce": 167,
+        "hash": "00dc33d494b20a463962d08752dddb703e2d46781315d4480765cd37eeb5e26e"
+    },
+    {
+        "index": 1,
+        "timestamp": "2026-12-11T09:31:12.987118+00:00",
+        "data": {
+            "nomor_ijazah": "12345",
+            "doc_hash": "ce20d873e56d865abdac1cb7d3713f49b12c754aec1c0b4b476c4088bfad0718",
+            "signature": "7a54842f4c21e56119a84519c93772eecfbae901438d127de9b694eb9b0f61dc0b929c77dc86ce16dc68c919a9fdc56ce5456c8a2d3f69ed1c43240ed546cebb393882d6e038ee23c37312d0082ab306b40200c68c08ee043eedb4f4a869748ecb6cf38d1ebf0e26e45f79cc3c8efd67bb1aece6f197276bad46866798cc63ef796e2cdbb7fa1bf8aa15b70dba94864881131d743093fc2d2cff1edbe191a7ec163f833b615f98d900fcfd76ab3c53ce1df12f28b9705b607cd06a6f4fbef539573c086990d5ad28de9c33719157db89ba72e5d79b22d009c96392699c59ecea0005b9a61f2214b7cf10dd9714c68045f2c3f1014edbc16088da404f09554bb1",
+            "identitas_terenkripsi": "qq055WbR8MrcXIGrbPgRRpsWhQ4RBE5w/8NbgOq8SQ+a580xHRRu5ISGNHFxTrlwKAzUVFDbkjmw3CT21g1weIHx",
+            "prodi": "Informatika",
+            "tanggal_lulus": "2026-12-19",
+            "penerbit": "ChainIjazah",
+            "filename": "fbcaea9d529b4487acab481886ca16f9.pdf"
+        },
+        "previous_hash": "00dc33d494b20a463962d08752dddb703e2d46781315d4480765cd37eeb5e26e",
+        "nonce": 256,
+        "hash": "006e54763d4998f8b7b559bd09e264635081b22cf0f9b9a95f2b80d769055de4"
+    }
+]
